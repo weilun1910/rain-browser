@@ -75,7 +75,7 @@ enum SelfTest {
         Fixture(key: "https://webkit.org/blog/safari-web-extensions-wkwebextension", source: .chrome,
                 title: "Safari web extensions and WKWebExtension in WebKit apps", text: "", daysAgo: 9, visits: 3),
         // Distractors
-        Fixture(key: "file:///fixtures/7-eleven/interviews.md", source: .markdown, title: "Gen Z interview synthesis",
+        Fixture(key: "file:///fixtures/larkmart/interviews.md", source: .markdown, title: "Gen Z interview synthesis",
                 text: """
                 # Gen Z interview synthesis
 
@@ -133,7 +133,7 @@ enum SelfTest {
                 d.body = ""
                 _ = store.importChrome([(d, a)])
             case .note, .markdown, .notion, .gdocs, .granola:
-                d.project = f.source == .markdown ? "7-Eleven" : "Notes"
+                d.project = f.source == .markdown ? "Larkmart" : "Notes"
                 d.root = f.source == .markdown ? "/fixtures" : nil
                 store.upsertFile(d, analysis: a)
             }
